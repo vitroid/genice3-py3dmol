@@ -1,0 +1,16 @@
+*~
+*.pyc
+#*
+dist/
+build/
+*.egg-info/
+*.png
+*.gro
+*.pdb
+
+README\.md\.1
+
+.ipynb_checkpoints/
+poetry.lock
+.vscode
+.idea
